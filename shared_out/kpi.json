@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-01-19T12:40:12.160477+00:00",
+  "sources": {
+    "budget": {
+      "source": "budget",
+      "status": "OK",
+      "message": null,
+      "rows": 54,
+      "missing_values": 1,
+      "scraped_at": "2026-01-19T12:39:26.185640+00:00",
+      "report_period": "2026-01-19"
+    },
+    "football": {
+      "source": "football",
+      "status": "OK",
+      "message": null,
+      "rows": 7,
+      "missing_values": 0,
+      "scraped_at": "2026-01-19T12:39:29.620929+00:00"
+    },
+    "inpc": {
+      "source": "inpc",
+      "status": "OK",
+      "message": null,
+      "rows": 24,
+      "missing_values": 37,
+      "scraped_at": "2026-01-19T12:39:31.384591+00:00",
+      "report_period": "2025-12"
+    }
+  }
+}

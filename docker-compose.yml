@@ -1,0 +1,9 @@
+services:
+  pipeline:
+    build:
+      context: .
+    env_file:
+      - .env
+    volumes:
+      - ./shared_out:/out
+    command: ["python", "-m", "app.main"]
